@@ -59,7 +59,7 @@ local developer = {
 ### 📊 GitHub İstatistiklerim
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Murat-Alpar&show_icons=true&theme=tokyonight&hide_border=true&locale=tr&bg_color=0d1117&title_color=a78bfa&icon_color=00a2ff&text_color=c9d1d9" alt="Murat Alpar GitHub İstatistikleri" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Murat-Alpar&show_icons=true&theme=tokyonight&hide_border=true&locale=tr&bg_color=0d1117&title_color=a78bfa&icon_color=00a2ff&text_color=c9d1d9" alt="Murat Alpar GitHub İstatistikleri" />
   <img height="175" src="https://streak-stats.demolab.com?user=Murat-Alpar&theme=tokyonight&hide_border=true&locale=tr&background=0d1117&ring=7c3aed&fire=00a2ff&currStreakLabel=a78bfa" alt="Murat Alpar Katkı Serisi" />
 </p>
 
